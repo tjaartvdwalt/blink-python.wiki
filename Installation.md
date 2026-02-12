@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Install Python 3.11 from the official Python website <https://www.python.org/downloads/latest/pymanager/>
+Install Python 3.11 from the official Python website <https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe>
 
 **Important Notes:**
 - Mediapipe does not yet support newer versions of Python. Install Python 3.11 from the link above
